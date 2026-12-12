@@ -20,7 +20,7 @@ A projection does not become state merely because it was projected. Each observe
 
 [**`BlackBox`**](./BlackBox.md) revisits **Turing's halting problem** as a thought experiment. Turing's diagonal argument establishes a limit on what any single machine may decide. Here the question shifts. ***What if the diagonal was expressed entirely as relational geometry?***
 
-> ***If the computation exists between observers, does it even matter what's inside the box?***
+> ***Imagine an infinite bus, not an infinite tape.***
 
 ---
 
