@@ -2,7 +2,9 @@
 
 [![DOI](./Relics/DOI.svg)](https://doi.org/10.5281/zenodo.22925882)
 
-[**`Oblivious Compute`**](https://github.com/ObliviousCompute) **reduces the machinery required for distributed computation by removing history and global coordination.** Each observer maintains only its own state and reacts locally to projections through an oblivious medium. No observer contains the field, and no middleware constructs it. ***The field is not produced by the machine. The field is the machine.***
+**In traditional systems computers maintain the state. In** [**`Oblivious Compute`**](https://github.com/ObliviousCompute) **the state maintains the computers.**
+
+***There is no God's eye view, diagonals are merely coincidence.***
 
 > **Check out the** [**`Examination`**](./Theory/Appendices/E.md) **section for a formal comparison.**
 
