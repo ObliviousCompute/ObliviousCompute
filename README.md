@@ -22,15 +22,15 @@
 
 ---
 
-## 🌀 Quickening 🌀
-
-**Trace the reasoning** **`⟶`**[**`Theory`**](./Theory/README.md)
-
----
-
 ## 🛋️ AfterHours 🛋️
 
 [**`Skeleton`**](./AfterHours/Skeleton/README.md)**`⟶`**[**`Hydra`**](./AfterHours/Hydra/README.md)**`⟶`**[**`Cerberus`**](./AfterHours/Cerberus/README.md)**`⟶`**[**`Byzantium`**](./AfterHours/Byzantium/README.md)**`⟶`**[**<code><img src="https://github.githubassets.com/images/icons/emoji/unicode/2622.png?v8" width="15" height="15" align="absmiddle" alt="☢️"></code>**](./Artifacts/ICBM/README.md "DOJ")
+
+---
+
+## 🌀 Quickening 🌀
+
+**Trace the reasoning** **`⟶`**[**`Theory`**](./Theory/README.md)
 
 ---
 
