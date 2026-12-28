@@ -24,8 +24,7 @@
 
 ## 🌀 Quickening 🌀
 
-**Trace the reasoning behind this project** **`⟶`**[**`Theory`**](./Theory/README.md)
-> ***This is a record of the process, not a manifesto.***
+**Trace the reasoning** **`⟶`**[**`Theory`**](./Theory/README.md)
 
 ---
 
