@@ -24,7 +24,7 @@
 
 ## 🛋️ AfterHours 🛋️
 
-[**`Skeleton`**](./AfterHours/Skeleton/README.md)**`⟶`**[**`Hydra`**](./AfterHours/Hydra/README.md)**`⟶`**[**`Cerberus`**](./AfterHours/Cerberus/README.md)**`⟶`**[**`Byzantium`**](./AfterHours/Byzantium/README.md)**`⟶`**[**<code><img src="https://github.githubassets.com/images/icons/emoji/unicode/2622.png?v8" width="15" height="15" align="absmiddle" alt="☢️"></code>**](./Artifacts/ICBM/README.md "DOJ")
+[**`Skeleton`**](./AfterHours/Skeleton/README.md)**`⟶`**[**`Hydra`**](./AfterHours/Hydra/README.md)**`⟶`**[**`Cerberus`**](./AfterHours/Cerberus/README.md)**`⟶`**[**`Byzantium`**](./AfterHours/Byzantium/README.md)
 
 ---
 
@@ -46,4 +46,4 @@
 
 ---
 
-[**`Apache 2.0`**](./LICENSE)`∙`[**`Notice`**](./NOTICE.md)
+<a href="./Artifacts/ICBM/README.md"><img align="right" src="./Artifacts/ICBM/Badge.svg" alt="☢️"></a> [**`Apache 2.0`**](./LICENSE)`∙`[**`Notice`**](./NOTICE.md)
