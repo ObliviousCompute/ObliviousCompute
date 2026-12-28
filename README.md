@@ -43,7 +43,7 @@
 
 ## 🪙 Support 🪙
 
-> **`₿itcoin`**`∙`[**`bc1qxycjy7fk29q4acaguglfz502rwpmvl3q43lu26`**](https://mempool.space/address/bc1qxycjy7fk29q4acaguglfz502rwpmvl3q43lu26 "View address on mempool.space")
+> **`₿itcoin`**`∙`[**`bc1qxycjy7fk29q4acaguglfz502rwpmvl3q43lu26`**](https://obliviouscompute.com/#bitcoin "Support Oblivious Compute")
 
 ---
 
