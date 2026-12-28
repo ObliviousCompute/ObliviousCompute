@@ -65,7 +65,7 @@ $\Large \Sigma_{M_s}$
 
 ---
 
-## 📜 License
+## 📜 License 📜
 
 See the [**`NOTICE`**](../../NOTICE.md) for **licensing information** on the [**`Oblivious Compute`**](https://github.com/ObliviousCompute) project.
 

@@ -77,7 +77,7 @@ A projection equal to `state` is self-equivalent and idempotent. A projection eq
 
 ---
 
-## 📜 License
+## 📜 License 📜
 
 See the [**`NOTICE`**](../../NOTICE.md) for licensing information on the [**`Oblivious Compute`**](https://github.com/ObliviousCompute) project.
 

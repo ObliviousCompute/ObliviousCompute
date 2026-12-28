@@ -2,7 +2,7 @@
 
 ***...Distributed Boolean Circuit...***
 
-<img src="../../Relics/9V.gif" width="250"/>
+<img src="../../Artifacts/9V.gif" width="250"/>
 
 > 😴 ***¿¿Oh...Was I XNORing...??*** 😴
 
@@ -30,13 +30,13 @@ Every vertex has **three possible outcomes**, determined by the charges composin
 
 ---
 
-<img src="../../Relics/HyperCube.svg" width="600"/>
+<img src="../../Artifacts/HyperCube.svg" width="600"/>
 
 > *The cube conceals two interlocking tetrahedra, each with a charged apex opposite its base.*
 
 ---
 
-## 🐧 Operating System Support
+## 🐧 Operating System Support 🐧
 
 - ✅ Linux  
 - ✅ macOS  
@@ -44,7 +44,7 @@ Every vertex has **three possible outcomes**, determined by the charges composin
 
 ---
 
-## 🍄 Install
+## 🍄 Install 🍄
 
 ***To run 9Volt, install it with:***
 
@@ -58,13 +58,13 @@ You’ll need **Python 3.10+** and an **80x24 UNIX-like terminal environment.**
 
 ---
 
-## ☁️ Networking
+## ☁️ Networking ☁️
 
 **9Volt runs locally over UDP loopback sockets.**
 
 ---
 
-<img src="../../Relics/Octangula.svg" width="200"/>
+<img src="../../Artifacts/Octangula.svg" width="200"/>
 
 ---
 
@@ -72,7 +72,7 @@ You’ll need **Python 3.10+** and an **80x24 UNIX-like terminal environment.**
 
 ---
 
-## 📜 License
+## 📜 License 📜
 
 See the [**`NOTICE`**](../../NOTICE.md) for licensing information on the [**`Oblivious Compute`**](https://github.com/ObliviousCompute) project.
 

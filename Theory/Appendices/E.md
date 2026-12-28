@@ -30,7 +30,7 @@ If need be, **strip away that formalism's separate representations until an irre
 
 ### State-based CRDTs
 
-In [*`A Comprehensive Study of Convergent and Commutative Replicated Data Types`*](../../Relics/Peers/2011-CRDT.pdf), Shapiro, Preguiça, Baquero, and Zawirski formalize replicated objects whose independently modified replicas converge under state-based or operation-based conditions. State-based CRDTs provide a close comparison because their formal object is replicated state.
+In [*`A Comprehensive Study of Convergent and Commutative Replicated Data Types`*](../../Artifacts/Peers/2011-CRDT.pdf), Shapiro, Preguiça, Baquero, and Zawirski formalize replicated objects whose independently modified replicas converge under state-based or operation-based conditions. State-based CRDTs provide a close comparison because their formal object is replicated state.
 
 **Point of contact:** Independent replicas maintain state and exchange state without foreground synchronization.
 
@@ -38,7 +38,7 @@ In [*`A Comprehensive Study of Convergent and Commutative Replicated Data Types`
 
 ### Tuples On The Air
 
-In [*`Tuples On The Air: A Middleware for Context-Aware Computing in Dynamic Networks`*](../../Relics/Peers/2003-Tuples.pdf), Mamei, Zambonelli, and Leonardi use spatially distributed tuples to represent contextual information and support uncoupled interactions between distributed components.
+In [*`Tuples On The Air: A Middleware for Context-Aware Computing in Dynamic Networks`*](../../Artifacts/Peers/2003-Tuples.pdf), Mamei, Zambonelli, and Leonardi use spatially distributed tuples to represent contextual information and support uncoupled interactions between distributed components.
 
 **Point of contact:** Information can be projected into a distributed environment and encountered by independently operating components.
 
@@ -46,7 +46,7 @@ In [*`Tuples On The Air: A Middleware for Context-Aware Computing in Dynamic Net
 
 ### Field Calculus
 
-In [*`From Distributed Coordination to Field Calculus and Aggregate Computing`*](../../Relics/Peers/2019-FieldCalculus.pdf), Viroli et al. develop the Field Calculus lineage as a formal model for specifying and composing collective behavior. The later [*`The eXchange Calculus`*](../../Relics/Peers/2024-eXchange.pdf) develops this lineage further by combining computation, communication, and state over time within a single exchange construct.
+In [*`From Distributed Coordination to Field Calculus and Aggregate Computing`*](../../Artifacts/Peers/2019-FieldCalculus.pdf), Viroli et al. develop the Field Calculus lineage as a formal model for specifying and composing collective behavior. The later [*`The eXchange Calculus`*](../../Artifacts/Peers/2024-eXchange.pdf) develops this lineage further by combining computation, communication, and state over time within a single exchange construct.
 
 **Point of contact:** Computation is understood at the scale of a collective rather than only as a collection of isolated outputs.
 
@@ -54,7 +54,7 @@ In [*`From Distributed Coordination to Field Calculus and Aggregate Computing`*]
 
 ### Broadcast Consensus
 
-In [*`Expressive Power of Broadcast Consensus Protocols`*](../../Relics/Peers/2019-BroadConsensus.pdf), Blondin, Esparza, and Jaax study anonymous finite-state agents extended with reliable global broadcasts.
+In [*`Expressive Power of Broadcast Consensus Protocols`*](../../Artifacts/Peers/2019-BroadConsensus.pdf), Blondin, Esparza, and Jaax study anonymous finite-state agents extended with reliable global broadcasts.
 
 **Point of contact:** Agents can participate in collective computation through a shared broadcast mechanism without requiring individually addressed ordinary recipients.
 
@@ -62,7 +62,7 @@ In [*`Expressive Power of Broadcast Consensus Protocols`*](../../Relics/Peers/20
 
 ---
 
-🧭 **[**`EXIT`**](https://github.com/ObliviousCompute)...**
+🧭 [**`EXIT`**](../../README.md)***...***
 
 ---
 

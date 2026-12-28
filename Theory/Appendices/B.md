@@ -119,11 +119,11 @@ Hydra had made the field visible through conservation among fluid states. NineVo
 
 ## How to Read This
 
-Begin with **Spark** for the shortest introduction. Read Prime, HaltingMachine, and NineVolt with its companion papers, then turn to Examination for the comparisons.
+Begin with **Spark** for the shortest introduction. Read Prime, HaltingMachine, and NineVolt with its companion papers.
 
-Explore **AfterHours** for the extended implementations, and **ICBM** in Relics for another compact specimen. Their placement is organized for understanding, not chronology.
+Under **Quickening**, follow **Theory** for the reasoning behind the mathematics and **Examination** for comparisons with other models.
 
-Read **Theory** to follow the reasoning behind the mathematical presentation.
+Explore **AfterHours** for the extended implementations. The order is a reading path, not a chronology.
 
 This appendix records how the work developed. It does not establish novelty simply by documenting the order of conception.
 

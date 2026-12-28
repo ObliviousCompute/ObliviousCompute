@@ -4,7 +4,7 @@
 
 ---
 
-<img src="../../Relics/Awake.gif" width="300"/>
+<img src="../../Artifacts/Awake.gif" width="300"/>
 
 ---
 
@@ -40,7 +40,7 @@ Suppose the field already represents nearly **1,000,000 points of computed state
 
 ***MacAttack*** is a race. Pick a ***Thousand*** or ***Hundred Thousand*** tails and try to ***chomp the last bite.***
 
-<img src="../../Relics/Chomp.gif"/>
+<img src="../../Artifacts/Chomp.gif"/>
 
 ***After installation:***
 
@@ -52,7 +52,7 @@ Hydra MacAttack
 
 ---
 
-## 🐧 Operating System Support
+## 🐧 Operating System Support 🐧
 
 - ✅ Linux  
 - ✅ macOS  
@@ -60,7 +60,7 @@ Hydra MacAttack
 
 ---
 
-## 🍄 Install
+## 🍄 Install 🍄
 
 ***To run Hydra, install it with:***
 
@@ -73,7 +73,7 @@ You’ll need **Python 3.10+** and an **80x24 UNIX-like terminal environment.**
 
 ---
 
-## ☁️ Networking
+## ☁️ Networking ☁️
 
 ***Hydra runs in two modes.***
 
@@ -86,9 +86,9 @@ You’ll need **Python 3.10+** and an **80x24 UNIX-like terminal environment.**
 
 ---
 
-<img src="../../Relics/Alpha.png" width="400"/>
+<img src="../../Artifacts/Alpha.png" width="400"/>
 
-<img src="../../Relics/Bye.gif" width="400"/>
+<img src="../../Artifacts/Bye.gif" width="400"/>
 
 ---
 
@@ -96,7 +96,7 @@ You’ll need **Python 3.10+** and an **80x24 UNIX-like terminal environment.**
 
 ---
 
-## 📜 License
+## 📜 License 📜
 
 See the [**`NOTICE`**](../../NOTICE.md) for licensing information on the [**`Oblivious Compute`**](https://github.com/ObliviousCompute) project.
 

@@ -4,7 +4,7 @@
 
 ---
 
-<img src="../../Relics/DogBoard.png" width="550"/>
+<img src="../../Artifacts/DogBoard.png" width="550"/>
 
 > ***Bare-Bones Oblivious State***
 
@@ -39,7 +39,7 @@ Remove `proofs` to watch either demonstration run interactively.
 
 ---
 
-## 🐧 Operating System Support
+## 🐧 Operating System Support 🐧
 
 - ✅ Linux  
 - ✅ macOS  
@@ -47,7 +47,7 @@ Remove `proofs` to watch either demonstration run interactively.
 
 ---
 
-## 🍄 Install
+## 🍄 Install 🍄
 
 ***To run Cerberus, install it with:***
 
@@ -61,7 +61,7 @@ You’ll need **Python 3.10+** and an **80x24 UNIX-like terminal environment.**
 
 ---
 
-## ☁️ Networking
+## ☁️ Networking ☁️
 
 **Cerberus Runs locally over UDP loopback sockets.**
 
@@ -72,9 +72,9 @@ You’ll need **Python 3.10+** and an **80x24 UNIX-like terminal environment.**
 
 ---
 
-## 🏛️ Architecture
+## 🏛️ Architecture 🏛️
 
-<img src="../../Relics/DogTree.png" width="500"/>
+<img src="../../Artifacts/DogTree.png" width="500"/>
 
 > *How Bones shape the BonePile*
 
@@ -88,7 +88,7 @@ The **Oblivious Medium** lets Cerberus produce unusually rich distributed behavi
 
 ---
 
-## 📜 License
+## 📜 License 📜
 
 See the [**`NOTICE`**](../../NOTICE.md) for licensing information on the [**`Oblivious Compute`**](https://github.com/ObliviousCompute) project.
 

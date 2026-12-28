@@ -2,7 +2,7 @@
 
 ***...Rock. Paper. Scissors. Rock. Paper. Scissors...***  
 
-<img src="../../Relics/HaltingMachine.gif" width="350"/>
+<img src="../../Artifacts/HaltingMachine.gif" width="350"/>
 
 > ***...Forever...and ever...*** 
 
@@ -31,7 +31,7 @@ A projection does not become state merely because it was projected. Each observe
 
 ---
 
-## 🐧 Operating System Support
+## 🐧 Operating System Support 🐧
 
 - ✅ Linux  
 - ✅ macOS  
@@ -39,7 +39,7 @@ A projection does not become state merely because it was projected. Each observe
 
 ---
 
-## 🍄 Install
+## 🍄 Install 🍄
 
 ***To run HaltingMachine, install it with:***
 
@@ -53,7 +53,7 @@ You’ll need **Python 3.10+** and an **80x24 UNIX-like terminal environment.**
 
 ---
 
-## ☁️ Networking
+## ☁️ Networking ☁️
 
 **HaltingMachine runs locally over UDP loopback sockets.**
 
@@ -63,7 +63,7 @@ You’ll need **Python 3.10+** and an **80x24 UNIX-like terminal environment.**
 
 ---
 
-## 📜 License
+## 📜 License 📜
 
 See the [**`NOTICE`**](../../NOTICE.md) for licensing information on the [**`Oblivious Compute`**](https://github.com/ObliviousCompute) project.
 

@@ -4,7 +4,7 @@
 
 ---
 
-<img src="../../Relics/BringTheChips.gif"/>
+<img src="../../Artifacts/BringTheChips.gif"/>
 
 > *What you’re seeing isn’t a representation of the system, it **is** the system.*
 
@@ -20,13 +20,13 @@ When someone spends twice, the contradiction does not fracture the machine or di
 
 ---
 
-<img src="../../Relics/DoubleTrouble.gif"/>
+<img src="../../Artifacts/DoubleTrouble.gif"/>
 
 > *This GIF is over 4x the size of the Byzantium runtime.*
 
 ---
 
-## 🐧 Operating System Support
+## 🐧 Operating System Support 🐧
 
 - ✅ Linux  
 - ✅ macOS  
@@ -34,7 +34,7 @@ When someone spends twice, the contradiction does not fracture the machine or di
 
 ---
 
-## 🍄 Install
+## 🍄 Install 🍄
 
 ***To run Byzantium, install it with:***
 
@@ -48,7 +48,7 @@ You’ll need **Python 3.10+** and an **80x24 UNIX-like terminal environment.**
 
 ---
 
-## ☁️ Networking
+## ☁️ Networking ☁️
 
 ***Byzantium runs in two modes.***
 
@@ -60,23 +60,23 @@ You’ll need **Python 3.10+** and an **80x24 UNIX-like terminal environment.**
 
 ---
 
-## 🏛️ Architecture
+## 🏛️ Architecture 🏛️
 
-<img src="../../Relics/TreeGlyph.png" width="600"/>
+<img src="../../Artifacts/TreeGlyph.png" width="600"/>
 
 > *Glyphs are propagated to mutate the state.*
 
 ---
 
-<img src="../../Relics/CollectingSouls.gif" width="450"/>
+<img src="../../Artifacts/CollectingSouls.gif" width="450"/>
 
 ---
 
-🧭 **[**`EXIT`**](https://github.com/ObliviousCompute)...**
+🧭 [**`EXIT`**](../../README.md)***...***
 
 ---
 
-## 📜 License
+## 📜 License 📜
 
 See the [**`NOTICE`**](../../NOTICE.md) for licensing information on the [**`Oblivious Compute`**](https://github.com/ObliviousCompute) project.
 

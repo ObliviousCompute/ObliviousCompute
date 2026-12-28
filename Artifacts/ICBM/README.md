@@ -4,7 +4,7 @@
   
 ---
 
-<img src="../../Relics/ICBM.png" width="600"/>
+<img src="../ICBM.png" width="600"/>
 
 > ***Fission is 777 lines total. Fewer than 400 lines of distributed machinery.***
 
@@ -26,7 +26,7 @@ Every admitted Key changes the computation itself. One abort is a state. Two abo
 
 ---
 
-## 🐧 Operating System Support
+## 🐧 Operating System Support 🐧
 
 - ✅ Linux  
 - ✅ macOS  
@@ -34,7 +34,7 @@ Every admitted Key changes the computation itself. One abort is a state. Two abo
 
 ---
 
-## 🍄 Install
+## 🍄 Install 🍄
 
 ***To run ICBM, install it with:***
 
@@ -48,7 +48,7 @@ You’ll need **Python 3.10+** and an **80x24 UNIX-like terminal environment.**
 
 ---
 
-## ☁️ Networking
+## ☁️ Networking ☁️
 
 ***ICBM runs in two modes***
 
@@ -60,12 +60,12 @@ You’ll need **Python 3.10+** and an **80x24 UNIX-like terminal environment.**
 
 ---
 
-🧭 **[**`EXIT`**](https://BipX39.com)...**
+🧭 [**`EXIT`**](../../README.md)***...***
 
 ---
 
-## 📜 License
+## 📜 License 📜
 
 See the [**`NOTICE`**](../../NOTICE.md) for licensing information on the [**`Oblivious Compute`**](https://github.com/ObliviousCompute) project.
 
-Use it, study it, modify it—just respect the terms outlined there.
+Use it, study it, modify it. Just respect the terms outlined there.

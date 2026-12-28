@@ -1,4 +1,4 @@
-# 🌀 Theory 🌀
+# 🌀 Quickening 🌀
 
 [**`Geometry`**](./Geometry.md)**`⟶`**[**`Holography`**](./Holography.md)**`⟶`**[**`Admissibility`**](./Admissibility.md)**`⟶`**[**`Symmetry`**](./Symmetry.md)**`⟶`**[**`Singularity`**](./Singularity.md)
 
@@ -8,17 +8,17 @@
 
 ---
 
-## 📚 Appendices 
+## 📚 Appendices 📚
 
 [**`Axioms`**](./Appendices/A.md)**`•`**[**`Beginnings`**](./Appendices/B.md)**`•`**[**`Criticisms`**](./Appendices/C.md)**`•`**[**`Definitions`**](./Appendices/D.md)**`•`**[**`Examination`**](./Appendices/E.md)
 
 ---
 
-🧭 **[**`EXIT`**](https://github.com/ObliviousCompute)...**
+🧭 [**`EXIT`**](../README.md)***...***
 
 ---
 
-## 📜 License
+## 📜 License 📜
 
 See the [**`NOTICE`**](../NOTICE.md) for licensing information on the [**`Oblivious Compute`**](https://github.com/ObliviousCompute) project.
 
