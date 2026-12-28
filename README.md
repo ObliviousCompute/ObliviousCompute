@@ -12,7 +12,7 @@
 
 ## 🔮 Relic 🔮
 
-Conjure an oblivious network **`⟶`** [**`Mowsie`**](https://github.com/ObliviousCompute/Mowsie)
+Conjure an oblivious network **`⟶`**[**`Mowsie`**](https://github.com/ObliviousCompute/Mowsie)
 
 ---
 
@@ -24,7 +24,7 @@ Conjure an oblivious network **`⟶`** [**`Mowsie`**](https://github.com/Oblivio
 
 ## 🌀 Quickening 🌀
 
-Trace the reasoning behind this project **`⟶`** [**`Theory`**](./Theory/README.md)
+Trace the reasoning behind this project **`⟶`**[**`Theory`**](./Theory/README.md)
 > ***This is a record of the process, not a manifesto.***
 
 ---
@@ -43,8 +43,8 @@ Trace the reasoning behind this project **`⟶`** [**`Theory`**](./Theory/README
 
 ## 🪙 Support 🪙
 
-> **`₿itcoin`** `∙` [**`bc1qxycjy7fk29q4acaguglfz502rwpmvl3q43lu26`**](https://mempool.space/address/bc1qxycjy7fk29q4acaguglfz502rwpmvl3q43lu26 "View address on mempool.space")
+> **`₿itcoin`**`∙`[**`bc1qxycjy7fk29q4acaguglfz502rwpmvl3q43lu26`**](https://mempool.space/address/bc1qxycjy7fk29q4acaguglfz502rwpmvl3q43lu26 "View address on mempool.space")
 
 ---
 
-[**`Apache 2.0`**](./LICENSE) `∙` [**`Notice`**](./NOTICE.md)
+[**`Apache 2.0`**](./LICENSE)`∙`[**`Notice`**](./NOTICE.md)
