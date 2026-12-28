@@ -39,4 +39,4 @@ The Boolean cube also contains **two interlocking tetrahedra**, suggesting how s
 
 ---
 
-[Apache 2.0](../../LICENSE) · [Notice](../../NOTICE.md)
+[**`Apache 2.0`**](../../LICENSE)`∙`[**`Notice`**](../../NOTICE.md)

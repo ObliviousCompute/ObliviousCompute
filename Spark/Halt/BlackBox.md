@@ -38,4 +38,4 @@ No observer needs to know what another was dealt. **Each state is held in confid
 
 ---
 
-[Apache 2.0](../../LICENSE) · [Notice](../../NOTICE.md)
+[**`Apache 2.0`**](../../LICENSE)`∙`[**`Notice`**](../../NOTICE.md)

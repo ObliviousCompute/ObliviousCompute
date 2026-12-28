@@ -66,4 +66,4 @@ In [*`Expressive Power of Broadcast Consensus Protocols`*](../../Artifacts/Peers
 
 ---
 
-[Apache 2.0](../../LICENSE) · [Notice](../../NOTICE.md)
+[**`Apache 2.0`**](../../LICENSE)`∙`[**`Notice`**](../../NOTICE.md)

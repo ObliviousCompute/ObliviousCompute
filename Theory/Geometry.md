@@ -48,4 +48,4 @@ Consensus arose because independent observers must agree on a common account of 
 
 ---
 
-[Apache 2.0](../LICENSE) · [Notice](../NOTICE.md)
+[**`Apache 2.0`**](../LICENSE)`∙`[**`Notice`**](../NOTICE.md)

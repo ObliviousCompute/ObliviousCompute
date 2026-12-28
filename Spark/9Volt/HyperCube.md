@@ -48,4 +48,4 @@ Nothing in that language requires the box to be classical. A classical machine m
 
 ---
 
-[Apache 2.0](../../LICENSE) · [Notice](../../NOTICE.md)
+[**`Apache 2.0`**](../../LICENSE)`∙`[**`Notice`**](../../NOTICE.md)

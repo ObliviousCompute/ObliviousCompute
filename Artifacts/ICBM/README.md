@@ -64,4 +64,4 @@ You’ll need **Python 3.10+** and an **80x24 UNIX-like terminal environment.**
 
 ---
 
-[Apache 2.0](../../LICENSE) · [Notice](../../NOTICE.md)
+[**`Apache 2.0`**](../../LICENSE)`∙`[**`Notice`**](../../NOTICE.md)

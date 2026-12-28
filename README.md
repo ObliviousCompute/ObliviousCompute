@@ -12,7 +12,7 @@
 
 ## 🔮 Relic 🔮
 
-Conjure an oblivious network **`⟶`**[**`Mowsie`**](https://github.com/ObliviousCompute/Mowsie)
+**Conjure an oblivious network** **`⟶`**[**`Mowsie`**](https://github.com/ObliviousCompute/Mowsie)
 
 ---
 
@@ -24,7 +24,7 @@ Conjure an oblivious network **`⟶`**[**`Mowsie`**](https://github.com/Obliviou
 
 ## 🌀 Quickening 🌀
 
-Trace the reasoning behind this project **`⟶`**[**`Theory`**](./Theory/README.md)
+**Trace the reasoning behind this project** **`⟶`**[**`Theory`**](./Theory/README.md)
 > ***This is a record of the process, not a manifesto.***
 
 ---

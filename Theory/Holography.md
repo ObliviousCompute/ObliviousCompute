@@ -40,4 +40,4 @@ Every participant maintains only a local **facsimile**, shaped by its own hologr
 
 ---
 
-[Apache 2.0](../LICENSE) · [Notice](../NOTICE.md)
+[**`Apache 2.0`**](../LICENSE)`∙`[**`Notice`**](../NOTICE.md)

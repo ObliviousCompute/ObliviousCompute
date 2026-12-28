@@ -23,4 +23,4 @@ The definitions are intentionally withheld here. Introduced too early, the compo
 
 ---
 
-[Apache 2.0](../../LICENSE) · [Notice](../../NOTICE.md)
+[**`Apache 2.0`**](../../LICENSE)`∙`[**`Notice`**](../../NOTICE.md)

@@ -76,4 +76,4 @@ $\Large \Delta_n(\Omega)\cong\Omega$
 
 ---
 
-[Apache 2.0](../../LICENSE) · [Notice](../../NOTICE.md)
+[**`Apache 2.0`**](../../LICENSE)`∙`[**`Notice`**](../../NOTICE.md)

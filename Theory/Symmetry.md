@@ -42,4 +42,4 @@ No observer possesses the whole. **Their compatible views project the field**, w
 
 ---
 
-[Apache 2.0](../LICENSE) · [Notice](../NOTICE.md)
+[**`Apache 2.0`**](../LICENSE)`∙`[**`Notice`**](../NOTICE.md)

@@ -77,4 +77,4 @@ A projection equal to `state` is self-equivalent and idempotent. A projection eq
 
 ---
 
-[Apache 2.0](../../LICENSE) · [Notice](../../NOTICE.md)
+[**`Apache 2.0`**](../../LICENSE)`∙`[**`Notice`**](../../NOTICE.md)
