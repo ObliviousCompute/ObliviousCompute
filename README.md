@@ -47,8 +47,4 @@ Conjure an Oblivious Network with [**`Mowsie`**](https://github.com/ObliviousCom
 
 ---
 
-## 📜 License 📜
-
-See the [**`NOTICE`**](./NOTICE.md) for licensing information on the [**`Oblivious Compute`**](https://github.com/ObliviousCompute) project.
-
-Use it, study it, modify it, just respect the terms outlined there.
+[Apache 2.0](./LICENSE) · [Notice](./NOTICE.md)
