@@ -2,7 +2,7 @@
 
 ***...Rock. Paper. Scissors. Rock. Paper. Scissors...***  
 
-<img src="../../Artifacts/HaltingMachine.gif" width="350"/>
+<img src="https://obliviouscompute.com/Artifacts/ObliviousCompute/HaltingMachine.gif" width="350"/>
 
 > ***...Forever...and ever...*** 
 

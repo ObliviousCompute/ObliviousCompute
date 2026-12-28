@@ -1,6 +1,6 @@
 # $\Omega$ Oblivious Compute $\Omega$
 
-[![DOI](./Artifacts/DOI.svg)](https://doi.org/10.5281/zenodo.22925882)
+[![DOI](https://obliviouscompute.com/Artifacts/ObliviousCompute/DOI.svg)](https://doi.org/10.5281/zenodo.22925882)
 
 **In traditional systems, computers maintain the state. In** [**`Oblivious Compute`**](https://github.com/ObliviousCompute)**, the state maintains the computers.**
 

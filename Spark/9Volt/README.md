@@ -2,7 +2,7 @@
 
 ***...Distributed Boolean Circuit...***
 
-<img src="../../Artifacts/9V.gif" width="250"/>
+<img src="https://obliviouscompute.com/Artifacts/ObliviousCompute/9V.gif" width="250"/>
 
 > 😴 ***¿¿Oh...Was I XNORing...??*** 😴
 
@@ -30,7 +30,7 @@ Every vertex has **three possible outcomes**, determined by the charges composin
 
 ---
 
-<img src="../../Artifacts/HyperCube.svg" width="600"/>
+<img src="https://obliviouscompute.com/Artifacts/ObliviousCompute/HyperCube.svg" width="600"/>
 
 > *The cube conceals two interlocking tetrahedra, each with a charged apex opposite its base.*
 
@@ -64,7 +64,7 @@ You’ll need **Python 3.10+** and an **80x24 UNIX-like terminal environment.**
 
 ---
 
-<img src="../../Artifacts/Octangula.svg" width="200"/>
+<img src="https://obliviouscompute.com/Artifacts/ObliviousCompute/Octangula.svg" width="200"/>
 
 ---
 

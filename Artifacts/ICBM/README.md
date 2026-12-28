@@ -4,7 +4,7 @@
   
 ---
 
-<img src="../ICBM.png" width="600"/>
+<img src="https://obliviouscompute.com/Artifacts/ObliviousCompute/ICBM.png" width="600"/>
 
 > ***Fission is 777 lines total. Fewer than 400 lines of distributed machinery.***
 

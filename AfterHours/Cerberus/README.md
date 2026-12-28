@@ -4,7 +4,7 @@
 
 ---
 
-<img src="../../Artifacts/DogBoard.png" width="550"/>
+<img src="https://obliviouscompute.com/Artifacts/ObliviousCompute/DogBoard.png" width="550"/>
 
 > ***Bare-Bones Oblivious State***
 
@@ -74,7 +74,7 @@ You’ll need **Python 3.10+** and an **80x24 UNIX-like terminal environment.**
 
 ## 🏛️ Architecture 🏛️
 
-<img src="../../Artifacts/DogTree.png" width="500"/>
+<img src="https://obliviouscompute.com/Artifacts/ObliviousCompute/DogTree.png" width="500"/>
 
 > *How Bones shape the BonePile*
 

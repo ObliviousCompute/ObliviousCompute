@@ -4,7 +4,7 @@
 
 ---
 
-<img src="../../Artifacts/BringTheChips.gif"/>
+<img src="https://obliviouscompute.com/Artifacts/ObliviousCompute/BringTheChips.gif"/>
 
 > *What you’re seeing isn’t a representation of the system, it **is** the system.*
 
@@ -20,7 +20,7 @@ When someone spends twice, the contradiction does not fracture the machine or di
 
 ---
 
-<img src="../../Artifacts/DoubleTrouble.gif"/>
+<img src="https://obliviouscompute.com/Artifacts/ObliviousCompute/DoubleTrouble.gif"/>
 
 > *This GIF is over 4x the size of the Byzantium runtime.*
 
@@ -62,13 +62,13 @@ You’ll need **Python 3.10+** and an **80x24 UNIX-like terminal environment.**
 
 ## 🏛️ Architecture 🏛️
 
-<img src="../../Artifacts/TreeGlyph.png" width="600"/>
+<img src="https://obliviouscompute.com/Artifacts/ObliviousCompute/TreeGlyph.png" width="600"/>
 
 > *Glyphs are propagated to mutate the state.*
 
 ---
 
-<img src="../../Artifacts/CollectingSouls.gif" width="450"/>
+<img src="https://obliviouscompute.com/Artifacts/ObliviousCompute/CollectingSouls.gif" width="450"/>
 
 ---
 

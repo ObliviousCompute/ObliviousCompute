@@ -4,7 +4,7 @@
 
 ---
 
-<img src="../../Artifacts/Awake.gif" width="300"/>
+<img src="https://obliviouscompute.com/Artifacts/ObliviousCompute/Awake.gif" width="300"/>
 
 ---
 
@@ -40,7 +40,7 @@ Suppose the field already represents nearly **1,000,000 points of computed state
 
 ***MacAttack*** is a race. Pick a ***Thousand*** or ***Hundred Thousand*** tails and try to ***chomp the last bite.***
 
-<img src="../../Artifacts/Chomp.gif"/>
+<img src="https://obliviouscompute.com/Artifacts/ObliviousCompute/Chomp.gif"/>
 
 ***After installation:***
 
@@ -86,9 +86,9 @@ You’ll need **Python 3.10+** and an **80x24 UNIX-like terminal environment.**
 
 ---
 
-<img src="../../Artifacts/Alpha.png" width="400"/>
+<img src="https://obliviouscompute.com/Artifacts/ObliviousCompute/Alpha.png" width="400"/>
 
-<img src="../../Artifacts/Bye.gif" width="400"/>
+<img src="https://obliviouscompute.com/Artifacts/ObliviousCompute/Bye.gif" width="400"/>
 
 ---
 
