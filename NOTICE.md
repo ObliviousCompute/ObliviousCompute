@@ -2,7 +2,8 @@
 
 ## Oblivious Compute (OC)
 
-Copyright © 2026  
+Copyright © 2026 Oblivious Compute
+
 All rights reserved.
 
 This repository documents [**`Oblivious Compute`**](https://github.com/ObliviousCompute), a foundational distributed computation primitive, 
