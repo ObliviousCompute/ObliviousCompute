@@ -10,7 +10,7 @@
 
 ---
 
-## 🔮 Relic 🔮
+## 🔮 The Relic 🔮
 
 **Summon Oblivion** **`⟶`**[**`Mowsie`**](https://github.com/ObliviousCompute/Mowsie)
 
